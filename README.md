@@ -1,18 +1,23 @@
-# Sora-2-Automation Doorbell Cams
+# Sora 2 video automation
 
-Create Sora 2 AI videos about everyday situations that suddenly go stupid and chaotic, then auto-post everywhere with Blotato.
+An n8n workflow that turns a short idea into a video and posts it to YouTube, Instagram and TikTok without manual steps. The videos look like doorbell camera clips of normal moments that turn silly.
 
-**This is just a public description. To access the private workflow repo, contact me.**  
-[→ Private repository link](https://github.com/IShauryaI/Sora-2-Automation-doorbell-cams-workflow)
+This page describes the workflow. The workflow file itself is private.
 
-## How It Works  
-- Generates a structured viral prompt with Claude, then submits a Sora‑2 job via Kie and waits for completion  
-- Uploads the result to Blotato and posts sequentially to YouTube, Instagram, and TikTok  
+<img width="1663" alt="The workflow in n8n" src="https://github.com/user-attachments/assets/6b86ed0e-623c-471d-9560-b21f72e58df9" />
 
-<img width="1663" height="897" alt="2025-10-28_21-32-05" src="https://github.com/user-attachments/assets/6b86ed0e-623c-471d-9560-b21f72e58df9" />
+## How it works
 
+1. **Idea:** the workflow starts with a short idea.
+2. **Prompt:** Claude writes a full video prompt with the scene, the camera and the sound.
+3. **Video:** the prompt goes to Sora 2 through the Kie API. The workflow waits until the video is ready.
+4. **Post:** the video is uploaded to Blotato, which posts it to each platform one after another.
 
-## Tech & APIs  
-Claude · OpenAI · Runway · Blotato · TikTok API · Instagram API · YouTube API
+## Tools
 
-> Full n8n workflow JSON is stored privately in a separate repository.
+n8n, Claude, Sora 2, Kie and Blotato
+
+## Good to know
+
+- The videos are made by AI. Each platform asks creators to label videos like these.
+- Every video costs money through the Kie API.
